@@ -1,6 +1,6 @@
 # Application Tour
 
-WimForge presents one Material desktop shell around ten workflow pages. The pages edit a declarative project; image-changing commands appear only after the project is converted into a reviewable servicing plan.
+WimForge presents one Material desktop shell around twelve workflow pages. The pages edit a declarative project, manage reviewed VM operations, or host an explicit in-app shell; image-changing commands appear only after the project is converted into a reviewable servicing plan.
 
 For a safe tour that does not require production media, start the populated demo project:
 
@@ -8,7 +8,7 @@ For a safe tour that does not require production media, start the populated demo
 .\WimForge.exe --demo --language bilingual --page overview
 ```
 
-The accepted language values are `en`, `zh-HK`, and `bilingual`. Accepted page IDs are `overview`, `source`, `customize`, `gpo`, `unattended`, `packages`, `winforge`, `plan`, `history`, and `settings`.
+The accepted language values are `en`, `zh-HK`, and `bilingual`. Accepted page IDs are `overview`, `source`, `customize`, `gpo`, `unattended`, `packages`, `winforge`, `vmlab`, `plan`, `history`, `settings`, and `terminal`. `vm-lab` is accepted as an alias for `vmlab` at startup.
 
 ## Global shell
 
@@ -22,7 +22,7 @@ The navigation rail remains available throughout the desktop workflow. At narrow
 
 The project summary at the bottom of the rail shows the active project, Git status, and job progress. Informational sheets, snackbars, the notification drawer, and contextual history are in-app surfaces rather than native blocking dialogs.
 
-## The ten pages
+## The twelve pages
 
 | Route | What to do there | Detailed guide |
 | --- | --- | --- |
@@ -33,9 +33,11 @@ The project summary at the bottom of the rail shows the active project, Git stat
 | **Unattended Studio** | Build or import a portable profile and export Windows answer-file XML. | [Unattended Studio](Unattended-Studio) |
 | **Package Studio** | Select first-logon software, validate provider/trust metadata, and stage a resumable bundle. | [Package Studio](Package-Studio) |
 | **WinForge Bridge** | Review typed actions, detect a runtime contract, and stage a verified OEM payload. | [WinForge Bridge](WinForge-Bridge) |
+| **Virtual Machine Lab** | Discover installed VMware/VirtualBox providers, create or load VMs, review lifecycle and device operations, manage snapshots, and retain validation evidence. | [Virtual Machine Lab](Virtual-Machine-Lab) |
 | **Review & run** | Inspect commands, dependencies, risk markers, elevation, checkpoints, and execution state. | [Review and Run](Review-and-Run) |
 | **History & recovery** | Selectively undo/redo project intent, inspect commits/diffs, and review notification history. | [History Time Machine](History-Time-Machine) |
 | **Settings** | Choose language/theme, job limits, failsafes, project automation, and inspect notification storage. | [Settings](Settings) |
+| **Embedded terminal** | Run an explicitly started elevated PowerShell or Command Prompt session through ConPTY with bounded in-app output and no external console. | [Embedded Terminal](Embedded-Terminal) |
 
 ## Keyboard and pointer actions
 
@@ -56,6 +58,8 @@ Undo appends compensating history; it does not rewrite the past or reverse exter
 4. Open **Review & run** and inspect the resulting command and dependency change without running it.
 5. Use `Ctrl+Z`, then inspect the new action in **History & recovery**.
 6. Create a test notification from **Settings** and exercise read, dismiss, restore, delete, and undo in the bell drawer.
+7. Open **Virtual Machine Lab** to inspect provider discovery and exact-preview safety; no hypervisor is installed by WimForge.
+8. Open **Embedded terminal** and read its elevation/bounds notice. Start a session only if you intend to run an administrator command.
 
 The current checked-in image gallery is on [Screenshots](Screenshots).
 

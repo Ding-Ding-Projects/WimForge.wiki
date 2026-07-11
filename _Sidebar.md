@@ -22,6 +22,7 @@
 - [Unattended Studio](Unattended-Studio)
 - [Docker Provisioning](Docker-Provisioning)
 - [WinForge Bridge](WinForge-Bridge)
+- [Virtual Machine Lab](Virtual-Machine-Lab)
 
 **State and automation**
 
@@ -29,6 +30,7 @@
 - [Notification Center](Notification-Center)
 - [Project Bundles](Project-Bundles)
 - [Settings](Settings)
+- [Embedded Terminal](Embedded-Terminal)
 - [Command-Line Interface](CLI)
 
 **Reference**

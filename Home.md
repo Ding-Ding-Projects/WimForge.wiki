@@ -1,6 +1,6 @@
 # WimForge Wiki
 
-WimForge is a standalone, MIT-licensed Windows image customization studio written in C++20 and Qt 6.8. It gives one desktop home to offline Windows servicing, software selection, installed Group Policy definitions, unattended setup, WinForge-family staging, non-blocking notifications, and Git-backed history.
+WimForge is a standalone, MIT-licensed Windows image customization studio written in C++20 and Qt 6.8. It gives one desktop home to offline Windows servicing, software selection, installed Group Policy definitions, unattended setup, WinForge-family staging, reviewed VMware/VirtualBox management, an elevated in-app terminal, non-blocking notifications, and Git-backed history.
 
 [Material documentation](https://codingmachineedge.github.io/WimForge/) · [Source repository](https://github.com/codingmachineedge/WimForge) · [Windows releases](https://github.com/codingmachineedge/WimForge/releases) · [Issues](https://github.com/codingmachineedge/WimForge/issues)
 
@@ -11,7 +11,7 @@ WimForge is an independent alternative to NTLite, not an NTLite product. It is e
 | Page | What it covers |
 | --- | --- |
 | [Getting Started](Getting-Started) | Install, first launch, first project, shortcuts, and the end-to-end workflow |
-| [Application Tour](Application-Tour) | The global shell and all ten desktop routes |
+| [Application Tour](Application-Tour) | The global shell and all twelve desktop routes |
 | [Projects and Sources](Projects-and-Sources) | Project creation, source inspection, working paths, editions, and outputs |
 | [Customize](Customize) | Updates, drivers, features, apps, components, settings, answer files, and post-setup items |
 | [Image Servicing](Image-Servicing) | Sources, immutable workspaces, DISM plan ordering, outputs, and online mode |
@@ -26,9 +26,11 @@ WimForge is an independent alternative to NTLite, not an NTLite product. It is e
 | [Settings](Settings) | Language, theme, job limits, failsafes, automation, and notification storage |
 | [CLI](CLI) | Headless automation, deterministic JSON, response files, and exit codes |
 | [WinForge Bridge](WinForge-Bridge) | Typed recipes, runtime contracts, OEM staging, and resumable replay |
+| [Virtual Machine Lab](Virtual-Machine-Lab) | VMware/VirtualBox discovery, managed and external VMs, lifecycle, snapshots, exact review, and validation evidence |
+| [Embedded Terminal](Embedded-Terminal) | Elevated ConPTY shell sessions with bounded in-app output and no external console window |
 | [Safety and Recovery](Safety-and-Recovery) | Trust boundaries, atomic publication, crash recovery, and deployment checklist |
 | [Troubleshooting](Troubleshooting) | Startup, source, plan, external-tool, recovery, and studio diagnostics |
-| [Screenshots](Screenshots) | Current gallery, ten-route capture map, and safe capture guidance |
+| [Screenshots](Screenshots) | Current gallery, twelve-route capture map, and safe capture guidance |
 | [Architecture and Data Layout](Architecture-and-Data-Layout) | QML/controller/core boundaries and on-disk state |
 | [Building and Releases](Building-and-Releases) | Qt/CMake build, tests, installer, portable package, and release automation |
 | [Contributing](Contributing) | Build, test, documentation, safety, and pull-request expectations |
@@ -47,6 +49,7 @@ Package, GPO, unattended, and WinForge configuration feeds that same project and
 - Material-styled controls with icons and text
 - English, Hong Kong Cantonese, and bilingual display modes
 - Non-modal in-app sheets, snackbars, inline validation, and a notification drawer
+- Bounded ConPTY shell output in-app; routine command tasks do not open external terminal windows
 - Jobs continue while informational or editing surfaces are open
 - `Ctrl+Z` for the active context
 - `Ctrl+Shift+Z` or a desktop right-click for the active-page/global mini history manager; element-level filtering is available in the core and CLI

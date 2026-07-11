@@ -1,6 +1,6 @@
 # Screenshots
 
-The canonical gallery covers all ten desktop routes. Every image comes from the
+The canonical gallery covers all twelve desktop routes. Every image comes from the
 same build, populated non-production demo, English UI mode, 1,480×920 Qt Quick
 client area, and 96-DPI PNG output. A route-specific public fixture keeps paths,
 Git history, settings, and notification state deterministic without exposing a
@@ -36,6 +36,10 @@ real Windows image, private project, account name, or secret.
 
 ![WinForge Bridge showing typed recipe actions, runtime contract detection, portable recipe controls, and verified ISO staging](https://raw.githubusercontent.com/codingmachineedge/WimForge/main/docs/screenshots/winforge-bridge.png)
 
+### Virtual Machine Lab
+
+![Virtual Machine Lab showing installed VMware and VirtualBox provider discovery, managed and external inventory, lifecycle controls, exact-operation review, and validation evidence](https://raw.githubusercontent.com/codingmachineedge/WimForge/main/docs/screenshots/virtual-machine-lab.png)
+
 ### Review and run
 
 ![Review and run showing the reviewed operation list, deterministic verification steps, concurrency control, checkpoint setting, and explicit run button](https://raw.githubusercontent.com/codingmachineedge/WimForge/main/docs/screenshots/review-run.png)
@@ -48,13 +52,23 @@ real Windows image, private project, account name, or secret.
 
 ![Settings showing language, Material theme, interface density, motion, concurrency, scratch-space reserve, and failsafe controls](https://raw.githubusercontent.com/codingmachineedge/WimForge/main/docs/screenshots/settings.png)
 
+### Embedded terminal
+
+![Embedded Terminal showing a trusted administrator shell selector, project working directory, bounded in-app ConPTY output, command input, and process-tree stop actions](https://raw.githubusercontent.com/codingmachineedge/WimForge/main/docs/screenshots/embedded-terminal.png)
+
 ## Reproduce the gallery
 
-Build the Debug application, then run the committed capture script from the
-repository root:
+Build the restricted documentation harness, then run the committed capture
+script from the repository root. The harness uses an `asInvoker` manifest so a
+12-route automation run does not display 12 UAC prompts, and it refuses to run
+unless both `--demo` and `--screenshot` are present. Normal and release builds
+still embed `requireAdministrator`.
 
 ```powershell
-cmake --build build --config Debug --target WimForge --parallel
+cmake -S . -B build-capture -G "Visual Studio 17 2022" -A x64 `
+  -DCMAKE_PREFIX_PATH=C:\Qt\6.8.3\msvc2022_64 `
+  -DWIMFORGE_DOCUMENTATION_CAPTURE=ON -DBUILD_TESTING=OFF
+cmake --build build-capture --config Debug --target WimForge --parallel
 ./scripts/capture-documentation-screenshots.ps1
 ```
 
@@ -73,9 +87,11 @@ produces dimensions inconsistent with the rest of the set.
 | Unattended Studio | `unattended` | `unattended.png` |
 | Package Studio | `packages` | `package-studio.png` |
 | WinForge Bridge | `winforge` | `winforge-bridge.png` |
+| Virtual Machine Lab | `vmlab` | `virtual-machine-lab.png` |
 | Review and run | `plan` | `review-run.png` |
 | History and recovery | `history` | `history.png` |
 | Settings | `settings` | `settings.png` |
+| Embedded terminal | `terminal` | `embedded-terminal.png` |
 
 ## Capture contract
 
